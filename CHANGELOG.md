@@ -1,6 +1,6 @@
 # Unreleased
 
-- Configure Dependabot for npm and github-actions and add private vulnerability reporting guidance. No runtime or release version changed. [#112](https://github.com/Tornevall/tornevalls-resurs-bank-payment-gateway-for-woocommerce/issues/112)
+- Configure Dependabot for grouped npm and GitHub Actions security updates, disable routine version-update pull requests, and add private vulnerability reporting guidance. No runtime or release version changed. [#112](https://github.com/Tornevall/tornevalls-resurs-bank-payment-gateway-for-woocommerce/issues/112)
 
 # 1.2.37
 
